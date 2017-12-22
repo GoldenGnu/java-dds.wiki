@@ -1,1 +1,1 @@
-Welcome to the java-dds wiki!
+[Support Formats](https://github.com/GoldenGnu/java-dds/wiki/Supported-Formats)
