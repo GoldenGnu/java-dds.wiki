@@ -24,7 +24,6 @@
   * DXT4
 
 ## Not included in 1.0.0 ##
-Added in [r33](https://code.google.com/p/java-dds/source/detail?r=33):
   * YUV for uncompressed formats _(untested)_
   * RGBG, GRGB, UYVY, YUY2 compressed formats
   * DXT5nm
